@@ -13,6 +13,7 @@ Title are listed in **alphabetical** order.
    - [ShareTextures](https://www.sharetextures.com/models) (Less models)
    - [Smithsonian | 3D Digitalization](https://3d.si.edu/cc0)
    - [FreePoly](https://www.freepoly.org/en)
+   - [Horrd](https://horrd.com/models/small-glb/) (GLB props under 2 MB, with triangle counts)
    - [Sketchfab CC0](https://sketchfab.com/search?features=downloadable&licenses=7c23a1ba438d4306920229c12afcb5f9&type=models)
    - [CC0 3D](https://cc03d.com/)
    - [.Blend File](https://www.blendfile.com/)
